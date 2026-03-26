@@ -2,7 +2,7 @@
 [![GitHub User's stars](https://img.shields.io/github/stars/luciasernat?style=flat-square)](https://github.com/luciasernat?tab=stars)
 
 ## About
-👋 ¡Hola! Soy **Lucia Serrano**. Soy una desarrolladora apasionada por la tecnología, con interés en control de versiones, colaboración en equipos y desarrollo de software. Trabajo en proyectos enfocados en Python, JavaScript/TypeScript y aplicaciones web modernas.
+👋 ¡Hola! Soy **Lucia Serna**. Soy una desarrolladora apasionada por la tecnología, con interés en control de versiones, colaboración en equipos y desarrollo de software. Trabajo en proyectos enfocados en Python, JavaScript/TypeScript y aplicaciones web modernas.
 
 - 📍 **Location:** México
 - 🎓 **Education:** Estudiante de Ingeniería en Tecnologías Computacionales
